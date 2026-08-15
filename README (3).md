@@ -73,5 +73,4 @@ Our ResNet50 recall is actually higher than the paper's (100% vs 87.27%), but ou
 
 ## Author
 
-[Your Name] — [Your Student ID]
-GitHub: [Insert GitHub Link]
+Pratik Mane — 202401110033
